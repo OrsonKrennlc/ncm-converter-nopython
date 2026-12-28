@@ -7,3 +7,19 @@ __pycache__/
 
 # 本地工作区数据
 .workbuddy/
+
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+dist/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/ephemeral/
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Pods/
+
+# IDE
+.idea/
+*.iml
+.vscode/

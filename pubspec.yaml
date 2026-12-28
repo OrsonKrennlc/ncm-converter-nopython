@@ -1,0 +1,25 @@
+name: ncm_converter
+description: "网易云音乐 NCM 解密转换工具（Flutter 双平台版，无需 Python）。"
+publish_to: 'none'
+
+version: 3.0.0+3
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  file_selector: '>=1.0.3 <2.0.0'
+  desktop_drop: '>=0.6.0 <1.0.0'
+  path: '>=1.9.0 <2.0.0'
+  ffi: ">=2.1.0 <3.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: '>=5.0.0 <7.0.0'
+
+flutter:
+  uses-material-design: true
